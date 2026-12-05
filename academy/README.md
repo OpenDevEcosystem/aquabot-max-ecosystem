@@ -12,27 +12,27 @@ AQUABOT Academy es una iniciativa educativa vinculada con AQUABOT MAX ECOSYSTEM.
 
 ## Cursos en Moodle | Moodle courses
 
-**Estado al 5 de diciembre de 2026.** Las aulas de Moodle están en línea. La inscripción pública sigue pendiente de apertura. Los videos de los dos cursos ya se pueden ver en sus canales oficiales de YouTube.
+**Inscripción abierta desde el 5 de diciembre de 2026.** El registro está disponible en ambos idiomas. [Inscribirse en español](https://monitoreo.trespalos.org/academia?lang=es)
 
-**Status on December 5, 2026.** Both Moodle sites are online. Public enrollment is awaiting launch. The videos for both courses are available on their official YouTube channels.
+**Enrollment open since December 5, 2026.** Registration is available in both languages. [Enroll in English](https://monitoreo.trespalos.org/academia?lang=en)
 
 | Idioma / Language | Curso / Course | Aula Moodle / Moodle site | Videos |
 |---|---|---|---|
 | Español | Lagunas y calidad del agua | [Academia AQUABOT](https://academia.trespalos.org/) | [YouTube en español](https://www.youtube.com/channel/UCokEhbg0K3XJOTD7LUBIy_g) |
 | English | Lagoons and Water Quality | [AQUABOT Academy](https://academy.trespalos.org/) | [YouTube in English](https://www.youtube.com/channel/UCCQwsyFlmAZ5z-cVsLWJy5A) |
 
-Cada curso incluye 39 lecciones en video, una evaluación de tres preguntas por lección y una constancia PDF verificable con QR al aprobar todas las evaluaciones. La constancia se descarga desde Moodle y está previsto enviarla al correo registrado.
+Cada curso incluye 39 lecciones en video, una evaluación de tres preguntas por lección y una constancia PDF verificable con QR al aprobar todas las evaluaciones. La constancia se descarga en Moodle y se envía al correo registrado.
 
-Each course has 39 video lessons, a three-question quiz per lesson, and a QR-verifiable PDF certificate after passing all quizzes. Moodle provides the download, and the certificate is intended for delivery to the registered email address.
+Each course has 39 video lessons, a three-question quiz per lesson, and a QR-verifiable PDF certificate after passing all quizzes. The certificate is available for download in Moodle and is sent to the registered email address.
 
-### Cómo inscribirse cuando abra el registro
+### Cómo inscribirse
 
 1. Entra al portal de inscripción de AQUABOT Academy. La página toma el idioma del navegador y permite elegir **Español** o **English**. [Ir al registro](https://monitoreo.trespalos.org/academia)
 2. Escribe tu nombre, apellidos, correo electrónico y número de WhatsApp con código de país. Revisa y acepta el aviso de privacidad.
 3. Verifica primero tu correo y luego tu WhatsApp con los códigos que recibas. El portal te mostrará tu usuario, una contraseña temporal y el enlace al aula de tu idioma.
 4. Entra a tu aula de Moodle con esos datos. Para recuperar la contraseña, usa la opción **Recuperar contraseña** del portal de inscripción.
 
-### How to enroll when enrollment opens
+### How to enroll
 
 1. Open the AQUABOT Academy enrollment portal. The page uses your browser language, and you can choose **English** or **Español**. [Open enrollment portal](https://monitoreo.trespalos.org/academia)
 2. Enter your first and last names, email address, and WhatsApp number with country code. Review and accept the privacy notice.

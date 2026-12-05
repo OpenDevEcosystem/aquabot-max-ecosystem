@@ -49,7 +49,7 @@ A continuación se presentan las cinco actualizaciones documentadas más recient
 | Date / Fecha | Type / Tipo | Update / Actualización | Status / Estado | Details / Detalles |
 |---|---|---|---|---|
 | 2026-12-05 | 📚 Documentation / Documentación | Public datasets, descriptive statistics and Cartesian plots / Datos públicos, estadística descriptiva y gráficas cartesianas | ✅ Published / Publicado | [Dataset catalog / Catálogo](docs/datasets/README.md) |
-| 2026-12-05 | 🎓 Education / Educación | AQUABOT Academy in Spanish and English / AQUABOT Academy en español e inglés | ⏳ Moodle enrollment pending / Inscripción a Moodle pendiente | [Courses and registration / Cursos e inscripción](academy/README.md) |
+| 2026-12-05 | 🎓 Education / Educación | AQUABOT Academy in Spanish and English / AQUABOT Academy en español e inglés | ✅ Enrollment open / Inscripción abierta | [Courses and registration / Cursos e inscripción](academy/README.md) |
 | 2026-11-23 | ✨ New / Nuevo · 💻 Software | Official Android monitoring application / Aplicación Android oficial de monitoreo | ✅ Public beta / Beta pública | [Download / Descargar](downloads/android/README.md) |
 | 2026-11-23 | ✨ New / Nuevo · 🤖 Automation / Automatización | Controlled WhatsApp environmental report subscriptions / Suscripción autorizada a informes ambientales por WhatsApp | ✅ Operational / Operativo | [Read more / Ver detalles](updates/2026/2026-11-23-whatsapp-report-subscriptions.md) |
 | 2026-11-22 | 🛠 Fixed / Corregido · 🔬 Scientific validation / Validación científica | Regional marine SST display geometry / Geometría de SST marina regional | 🧪 In validation / En validación | [Read more / Ver detalles](CHANGELOG.md#2026-11-22-marine-sst) |
