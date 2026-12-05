@@ -54,6 +54,7 @@ Each update will include a publication date, a description of the improvement, a
 
 | Date / Fecha | Update / Actualización | Category / Categoría | Status / Estado |
 |---|---|---|---|
+| 2026-12-05 | [Public datasets and AQUABOT Academy / Datos públicos y AQUABOT Academy](2026/2026-12-05-datasets-academy.md) | Documentation · Education / Documentación · Educación | Data catalog published · Moodle enrollment pending / Catálogo publicado · Inscripción a Moodle pendiente |
 | 2026-11-23 | [📱 AQUABOT MAX for Android / AQUABOT MAX para Android](2026/2026-11-23-android-app.md) | Software · Mobile / Software · Móvil | ✅ Public beta / Beta pública |
 | 2026-11-23 | 📲 [WhatsApp Environmental Report Subscriptions / Suscripción a informes ambientales por WhatsApp](2026/2026-11-23-whatsapp-report-subscriptions.md) | Automation / Automatización | ✅ Operational / Operativo |
 | 2026-11-22 | [🛰️ Daily Satellite Reports Integration / Integración de informes satelitales diarios](2026/2026-11-22-informes-automaticos.md) | Automation / Automatización | ✅ Integrated / Integrado |
@@ -98,7 +99,7 @@ This record provides access to the historical evolution of the ecosystem, its ne
 
 ### Latest Update | Última actualización
 
-[📱 November 23, 2026 — AQUABOT MAX for Android / AQUABOT MAX para Android](2026/2026-11-23-android-app.md)
+[December 5, 2026 / 5 de diciembre de 2026 — Public datasets and AQUABOT Academy / Datos públicos y AQUABOT Academy](2026/2026-12-05-datasets-academy.md)
 
 ---
 

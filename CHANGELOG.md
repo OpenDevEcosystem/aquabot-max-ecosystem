@@ -10,6 +10,12 @@ Public, bilingual history of **AQUABOT MAX ECOSYSTEM**, including software, inte
 
 ---
 
+## 2026-12-05 — 📚 Documentation | Documentación
+
+**Español.** Catálogo de datos públicos con estadística descriptiva, tipos de datos y ejes de visualización. Fichas de los cursos de AQUABOT Academy en español e inglés con instrucciones de inscripción. La apertura del registro de Moodle sigue pendiente. [Catálogo](docs/datasets/README.md) · [Cursos](academy/README.md) · [Novedad](updates/2026/2026-12-05-datasets-academy.md)
+
+**English.** Public data catalog with descriptive statistics, data types, and chart axes. Spanish and English AQUABOT Academy course listings with enrollment instructions. Moodle enrollment is awaiting launch. [Catalog](docs/datasets/README.md) · [Courses](academy/README.md) · [Update](updates/2026/2026-12-05-datasets-academy.md)
+
 ## 2026-11-23 — ✨ New | Nuevo; 💻 Software
 <a id="2026-11-23-android"></a>
 

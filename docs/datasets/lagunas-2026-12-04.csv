@@ -1,0 +1,13 @@
+laguna,temperatura_media_c,temperatura_p95_c,oxigeno_capacidad_estimada_mg_l,temperatura_fecha,temperatura_calidad,nivel_relativo_percentil,nivel_relativo_clase,nivel_relativo_fecha
+Laguna de Tres Palos,32.46,33.46,7.25,2026-11-08,Utilizable,52.0,Dentro del intervalo habitual,2026-12-02
+Laguna de Coyuca,33.21,33.72,7.16,2026-11-16,Utilizable,77.3,Alto,2026-12-02
+Laguna de Chautengo,32.97,33.83,7.19,2026-11-24,Utilizable,76.6,Alto,2026-12-02
+Laguna de Mitla,31.36,32.20,7.39,2026-12-01,Utilizable,40.9,Dentro del intervalo habitual,2026-12-02
+Laguna de Tecomate,33.06,34.05,7.18,2026-11-08,Utilizable,89.1,Alto,2026-12-02
+Laguna de Nuxco,32.83,33.58,7.20,2026-12-01,Utilizable,85.9,Alto,2026-12-02
+Laguna de Tuxpan,29.03,30.24,7.69,2026-11-08,Utilizable,76.0,Alto,2026-12-02
+Laguna Las Salinas,36.09,36.92,6.83,2026-12-01,Con precaución,97.9,Muy alto,2026-11-29
+Laguna La Tejería,,,,,No disponible,,Referencia histórica insuficiente,2026-12-01
+Laguna de Pali,,,,,No disponible,93.8,Muy alto,2026-10-12
+Laguna Salina El Cuajo,33.04,34.47,7.18,2026-12-01,Utilizable,63.0,Dentro del intervalo habitual,2026-11-29
+Laguna Negra de Puerto Marqués,,,,,No disponible,64.3,Dentro del intervalo habitual,2026-12-02
