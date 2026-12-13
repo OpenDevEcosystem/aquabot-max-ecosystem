@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "run_id": "20261213_081836",
+  "report_date": "2026-12-13",
+  "generated_at_utc": "2026-12-13T14:18:36.294865+00:00",
+  "generated_at_local": "2026-12-13T08:18:36.294865-06:00",
+  "timezone": "America/Mexico_City",
+  "snapshot_sha256": "76d46dac5ed1f28adc18bdce44e2fb94b75da7908c8c33f507b0d20d2a3c6121",
+  "reports": {
+    "es": {
+      "language": "es",
+      "filename": "informe_satelital_12_lagunas_20261213_081836_es.pdf",
+      "sha256": "2c770a97b4a8f50d0bcec1c79bb9ac977c2f539dab4c7a6e738687f9100de147",
+      "size_bytes": 2877134,
+      "page_count": 15
+    },
+    "en": {
+      "language": "en",
+      "filename": "informe_satelital_12_lagunas_20261213_081836_en.pdf",
+      "sha256": "6620221a2e1363eb6eb846bdab2d14e190b744dae8ec62f85bbd5684f31e16e2",
+      "size_bytes": 2876000,
+      "page_count": 15
+    }
+  },
+  "source_manifest_files": [
+    "lst_map_batch_20261213_141312.json",
+    "satellite_oxygen_capacity_cube_20261213_141313_manifest.json",
+    "satellite_relative_water_level_cube_20261213_141836_selected.json"
+  ],
+  "actual_dissolved_oxygen_measured": false,
+  "absolute_water_level_measured": false,
+  "contains_recipient_personal_data": false
+}
